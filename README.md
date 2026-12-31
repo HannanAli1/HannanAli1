@@ -14,7 +14,7 @@ Right now, I'm focused on building open-source security engineering tools that p
 
 | Project | Stack | Focus | Status |
 | :--- | :--- | :--- | :--- |
-| [**SentinelSOC**](https://github.com/HannanAli1/sentinelsoc) | FastAPI · scikit-learn · SQLAlchemy · React · TypeScript · Tailwind · Docker | Mini SOC dashboard ingesting auth & network logs, detecting anomalies with Isolation Forest, and streaming live alerts over WebSockets | Active |
+| [**SentinelSOC**](https://github.com/HannanAli1/sentinelsoc) | FastAPI · scikit-learn · SQLAlchemy · React · TypeScript · Tailwind · Recharts · Docker | Full-stack mini SOC dashboard with Isolation Forest anomaly detection, live WebSocket alerts, log explorer, model tuning, and CSV/JSON incident exports | Live (v1.0) |
 | **PhishGuard** | Python · scikit-learn · FastAPI · React · Chrome Extension | Phishing URL & email header analyzer combining ML scoring with rule-based heuristics | Planned |
 | **RepoShield** | Python · GitHub Actions · DevSecOps | Automated PR scanner for leaked secrets and vulnerable dependencies with inline PR comments | Planned |
 | **SurfaceWatch** | Next.js · Python · NVD API · PDF Reports | Authorized attack surface monitor for subdomain/port discovery and CVE correlation | Planned |
